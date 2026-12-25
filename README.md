@@ -1,4 +1,4 @@
-My life has been changing rapidly this year, the second full year of my transition. My work with DSA has gotten really exciting and busy, but one thing my bizarre set of life choices still offers me is a substantial amount of time to read. Here are some of the more interesting things I've stumbled upon this year:
+My life has been changing rapidly this year, the second full year of my transition. My work with DSA has gotten really exciting and busy, but the one thing my bizarre set of life choices still offers me is a substantial amount of time to read. Here are some of the interesting things I've stumbled upon this year:
 
 ## [Lolly Willowes](https://www.gutenberg.org/ebooks/72223)
 
@@ -34,7 +34,7 @@ I went on a quest for the origins of the fantasy genre and the influences of Dun
 
 #### C. J. Cherryh, 1991
 
-I'm glad I read the [Expanse books](https://bookshop.org/books/leviathan-wakes/9780316129084) before this because it is a much better realized Oppressed Belter story. Not a complicated or far reaching book, just some people trapped by systems that they know are squeezing them dry, scrambling to survive and paranoid their partner will stab them in the back.
+I'm glad I read the [Expanse books](https://bookshop.org/books/leviathan-wakes/9780316129084) before this because it is a much better realized Oppressed Belter story. Claustrophobic and tense, just some people trapped by systems that they know are squeezing them dry, scrambling to survive and paranoid their partners will stab them in the back, suddenly dealing with a real conspiracy at interplanetary scale.
 
 ## [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 
