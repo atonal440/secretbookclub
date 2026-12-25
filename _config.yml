@@ -4,3 +4,9 @@ plugins:
 title: V's Secret Book Club
 description: Things I've read this year and enjoyed, presented without warranty.
 
+# The front page uses the index layout. Past years keep the look they had.
+defaults:
+- scope:
+    path: README.md
+  values:
+    layout: list

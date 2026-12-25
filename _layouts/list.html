@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+{%- comment -%}
+  Turns the Markdown into MARC catalogue records. Each entry is written as:
+      ## [Title](link)
+      #### Author, year
+      The write-up.
+  and comes out as fields 100 (author), 245 (title), 264 (year), 520 (summary)
+  and 856 (link). Organizations are 110; a film has no author, so its director
+  goes in 700. The two characters after each number are its MARC indicators.
+{%- endcomment %}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta property="og:title" content="{{ site.title | escape }}">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.description }}</p>
+  </header>
+  {%- assign halves = content | split: '<hr />' %}
+  {%- assign parts = halves[0] | split: '<h2' %}
+  {%- capture index %}{% endcapture %}
+  {%- capture records %}{% endcapture %}
+  {%- for part in parts offset: 1 %}
+    {%- assign h2 = part | split: '</h2>' | first | prepend: '<h2' %}
+    {%- assign title = h2 | strip_html | strip %}
+    {%- assign bits = h2 | split: 'id="' %}{% assign id = bits[1] | split: '"' | first %}
+    {%- assign url = nil %}
+    {%- if h2 contains 'href="' %}{% assign bits = h2 | split: 'href="' %}{% assign url = bits[1] | split: '"' | first %}{% endif %}
+    {%- assign bits = part | split: '<h4' %}
+    {%- assign byline = bits[1] | split: '</h4>' | first | prepend: '<h4' | strip_html | strip | split: ', ' %}
+    {%- assign name = byline | first %}{% assign year = byline | last %}
+    {%- assign bits = part | split: '</h4>' %}{% assign summary = bits[1] | strip %}
+    {%- assign kind = site.data.marc[name] | default: 'author' %}
+
+    {%- comment %} Warner, Sylvia Townsend {% endcomment %}
+    {%- assign words = name | split: ' ' %}{% assign surname = words | last %}
+    {%- capture inverted %}{{ surname }},{% for w in words %}{% unless forloop.last %} {{ w }}{% endunless %}{% endfor %}{% endcapture %}
+
+    {%- comment %} 245: is there an author entry, and how many characters to skip when filing {% endcomment %}
+    {%- assign entry = 1 %}{% if kind == 'film director' %}{% assign entry = 0 %}{% endif %}
+    {%- assign skip = 0 %}{% assign first_word = title | split: ' ' | first %}
+    {%- case first_word %}{% when 'A' %}{% assign skip = 2 %}{% when 'An' %}{% assign skip = 3 %}{% when 'The' %}{% assign skip = 4 %}{% endcase %}
+
+    {%- capture index %}{{ index }}
+      <li><a href="#{{ id }}"><span class="title">{{ title }}</span> <span class="author">{{ name }}</span> <span class="year">{{ year }}</span></a></li>{% endcapture %}
+    {%- capture records %}{{ records }}
+    <article id="{{ id }}">
+      {%- if kind == 'author' %}
+      <p data-tag="100 1_">{{ inverted }}</p>
+      {%- elsif kind == 'organization' %}
+      <p data-tag="110 2_">{{ name }}</p>
+      {%- endif %}
+      <h2 data-tag="245 {{ entry }}{{ skip }}">{% if url %}<a href="{{ url }}">{{ title }}</a>{% else %}{{ title }}{% endif %}</h2>
+      <p data-tag="264 _1">{{ year }}</p>
+      <div data-tag="520 __">{{ summary }}</div>
+      {%- if kind == 'film director' %}
+      <p data-tag="700 1_">{{ inverted }}, film director</p>
+      {%- endif %}
+      {%- if url %}
+      <p data-tag="856 4{% if url contains 'bookshop.org' %}2{% else %}0{% endif %}"><a href="{{ url }}">{{ url | remove_first: 'https://' }}</a></p>
+      {%- endif %}
+    </article>{% endcapture %}
+  {%- endfor %}
+  <nav aria-label="Index">
+    <ul>{{ index }}
+    </ul>
+  </nav>
+  <main>
+    <div class="intro">{{ parts[0] }}</div>
+{{ records }}
+    <footer>{{ halves[1] }}</footer>
+  </main>
+</body>
+</html>

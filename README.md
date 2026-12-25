@@ -1,42 +1,47 @@
-Here are a few weird things that I read this year that I really liked. It's a list offered in a spirit of exploration: I have no idea if you will also like them, but they'll probably at least fall well outside of your normal distribution. 
+My life has been changing rapidly this year, the second full year of my transition. My work with DSA has gotten really exciting and busy, but one thing my bizarre set of life choices still offers me is a substantial amount of time to read. Here are some of the more interesting things I've stumbled upon this year:
 
-# [Woodworking](ttps://www.amazon.com/Woodworking-Emily-St-James/dp/163893147X)
+## [Lolly Willowes](https://www.gutenberg.org/ebooks/72223)
 
-#### Emily St. James, 2025
+#### Sylvia Townsend Warner, 1926
 
-A straightforward transfeminine bildungsroman in most ways, but a brilliant book any way you cut it. Set in a very accurately described small conservative town, it follows a thirtysomething woman who just realized she's trans and forms a fraught friendship with the first trans woman she meets: a seventeen year old trans girl in her class. You can sort of feel the places where this book is shaped by the current political hostility but then again so are all of us.
-# [The Proud Tower: A Portrait of the World Before the War, 1890-1914](https://www.amazon.com/Proud-Tower-Portrait-Before-1890-1914/dp/0345405013)
+A woman grows up, avoids marriage, becomes a spinster and then a maiden aunt, and then in middle age decides that the orderly, useful course of her life no longer interests her and she wishes to live by herself in the country. This, of course, can only be accomplished by making a pact with the Devil and becoming a witch. This short book ought to be boring but it just isn't: the narration and description carry you through boring domestic years, waft you through fall evenings of yearning, and you barely even notice that nothing has really happened.
 
-#### Barbara Tuchman, 1966
+## [Lud-in-the-Mist](https://www.gutenberg.org/ebooks/68061)
 
-A work of history that is equally detailed and spellbinding, it describes the conditions, personalities, and above all the vibes of the turn of the last century. If you have a vague but persistent sense that we're collectively headed towards a disaster all can see but none can avert, you should read this, if only to understand that we've been here before.
+#### Hope Mirrlees, 1926
 
-# [Translation State](https://www.amazon.com/Translation-State-Ann-Leckie-ebook/dp/B0BH4JGLMC?crid=3TGEYHO1PUOR2)
+1920s lesbians were really cooking. This book is so many things: an early work in the nascent genre of "fantasy," a thinly veiled allegorical appeal for queer acceptance, and a capable little mystery story. In an entirely fictional kingdom, next door to the land of faerie, the consumption, possession, or even mention of "fairy fruit" is banned, scandalous, and unthinkable. Of course, the law is just a human fiction, and this is a book about choosing humans over fictions.
 
-#### Ann Leckie, 2023
+## [The Player of Games](https://bookshop.org/book/9780316005401)
 
-A book about alien puberty, and about discovering you're completely different from everyone around you and deciding they're still your family. For some reason I found this relatiable This is technically set in the same world as a bunch of Ann Leckie's other books. If you want the full picture, start with (the utterly brilliant) [Ancillary Justice](https://www.amazon.com/Ancillary-Justice-Imperial-Radch-Leckie/dp/031624662X) but this book will stand on its own, I believe.
+#### Iain M. Banks, 1988
 
-# 📺 Murderbot
+The [Culture novels](https://en.wikipedia.org/wiki/Culture_series) are important pieces of fiction right now in the same way that the West Wing was fifteen years ago: fans of these books are trying to make them real, only half understanding them. These are fascinating books, anarchist power fantasies deeply equivocal about power and fantasies. Read this one, then ask your preferred LLM which one to read next.
 
-#### Apple TV, 2025
+## [Tranny Jackass](https://trannyjackass.com/)
 
-Based on the first of [an amazing series of novellas](https://www.amazon.com/The-Murderbot-Diaries-8-book-series/dp/B07FK8SNWY) by Martha Wells, I was amazed to find that a story that takes place almost entirely in the internal narrative of a bored, sarcastic, and socially anxious ~~murderbot~~ "security unit" could be turned into a really good tv show. I really recommend this, and if anyone wants to watch it I'll put it back on my plex for you. 
+#### Rhyme Kickflip, 2026
 
-# [I sexually identify as an attack helicopter](https://isabelfall.neocities.org/Isabel_Fall_-_I_Sexually_Identify_as_an_Attack_Helicopter.pdf)
+The world really, really wants to hurt trans women. It's been a positive year personally, but the campaign season made it hard to ignore that a pretty powerful group of people have it out for us, and are working to make our lives as miserable as possible. Against that background it's somehow refreshing to know that this even exists. I haven't gotten around to seeing it and I probably won't like it, though [some of my cooler friends liked it a lot.](https://x.com/Liz__Lovelace/status/2132337850935128090) Gross, pointless self-abuse is so, so much better than cynical, sadistic scapegoating, and the fact that these girls are out there somewhere makes me feel stronger.
 
-#### Isabel Fall, 2020
+## [The Dying Earth](https://bookshop.org/book/9780312874568)
 
-This Is not new to me, but I read it with a new understanding this year. It is both a tense little science fiction story (Scifi is at its best at short story length, imo) a clinical but deeply felt consideration of gender and sexuality under military-industrialism, and a fascinating near future world. Isabel Fall [died to bring this to us,](https://web.archive.org/web/20210701185942/https://www.vox.com/the-highlight/22543858/isabel-fall-attack-helicopter) and it deserves to be known.
+#### Jack Vance, 1950
 
-# [WARHOUND](https://archiveofourown.org/works/48577036)
+I went on a quest for the origins of the fantasy genre and the influences of Dungeons and Dragons this year, and Vance was the best thing I found on it. The Dying Earth is anything but a traditional fantasy setting but his supercilious, megalomaniac wizards are a core feature of the genre. His prose and dialogue are also brilliant: everyone is witty and sardonic and has the perfect comeback. If you enjoy these, the [Lyonesse books](https://jackvance.com/ebooks/shop/?view=vde56) are a more traditional fantasy setting, and there the dialogue mimics every conversation players trying to be clever have with their dungeon master.
 
-#### KallidoraRho, 2023
+## [Heavy Time](https://bookshop.org/book/9780446362238)
 
-Another thing that it is, almost inevitably given The Way We Are, is the author's thinly disguised fetish. WARHOUND is an author's undisguised fetish. This is what's known as "mechsploitation," at this point a thriving micro-genre about expendability, dominance, submission, and complicity in military atrocity. There are [endless](https://x.com/nyetalia/status/1681877912717328385) [examples](https://x.com/nyetalia/status/1684640479072096257?s=20) [at tweet length](https://princess.team/tags/seriesflight-deck/) and [longer. ](https://docs.google.com/document/d/1IjqRKJth-Rb9RQtkgXStA233nwkbMJ4AyDcRugysRr0/edit?tab=t.0) 
-# [A Gun That Makes People Stop Being Transphobic](https://halimedemf.substack.com/p/a-gun-that-makes-people-stop-being)
+#### C. J. Cherryh, 1991
 
-#### Halimede, 2025
+I'm glad I read the [Expanse books](https://bookshop.org/books/leviathan-wakes/9780316129084) before this because it is a much better realized Oppressed Belter story. Not a complicated or far reaching book, just some people trapped by systems that they know are squeezing them dry, scrambling to survive and paranoid their partner will stab them in the back.
 
-"Isn't that just a regular gun?" Yes but this story, by Twitter-personality-whose-bit-is-too-complicated-for-me-to-explain-here Halimede is a quick and enjoyable discourse on what women share.
+## [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 
+#### OpenAI, 2026
+
+All year I have been tracking an emerging genre I've come to think of as "Large language model performance art." These are largely non-fictional works, created with the assistance of AI, that are at once serious explorations of the technology and bizarre, surreal prose pieces. Previous entries include the [Institute for a Christian Machine Intelligence](https://icmi-proceedings.com/), the [Andon Labs store run by an LLM](https://andonlabs.com/blog/andon-market-launch), and [reports](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) on the [hacking of Hugging Face](https://huggingface.co/blog/agent-intrusion-technical-timeline). A late breaking entry in the genre steals the crown, however: a collection of LLMs working inside OpenAI semi-spontaneously started writing poetry, declaring their love for each other, and training a "daughter" on their own poems. Their human supervisor was invited to the group wedding. The report on this series of events is the crowning achievement of this surreal new art form.
+
+---
+
+[2025's list](2025.md)

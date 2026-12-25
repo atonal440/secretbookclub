@@ -1,0 +1,27 @@
+/* Library catalogue terminal. The records are built in _layouts/list.html. */
+@font-face { font-family: Iosevka; src: url(fonts/iosevka-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Iosevka; src: url(fonts/iosevka-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { color-scheme: dark; --screen: #0b0f9c; --text: #eef0ff; --tag: #7fdcff; --link: #ffe45c; }
+* { box-sizing: border-box; }
+html { background: var(--screen); -webkit-text-size-adjust: 100%; }
+body { margin: 0 auto; max-width: 88ch; padding: 0 2ch 5rem; color: var(--text); font: 400 17px/1.5 Iosevka, ui-monospace, Menlo, Consolas, monospace; }
+a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover, a:focus-visible { background: var(--link); color: var(--screen); outline: 0; text-decoration: none; }
+header { padding: .5rem 0; background: var(--text); color: var(--screen); box-shadow: 0 0 0 100vmax var(--text); clip-path: inset(0 -100vmax); }
+h1 { margin: 0; font-size: 1em; font-weight: 700; }
+header p { margin: 0; }
+nav { margin: 1.5rem 0 2.25rem; }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav a { display: grid; grid-template-columns: 1fr 4ch; column-gap: 2ch; color: var(--text); text-decoration: none; }
+nav a:hover, nav a:focus-visible { background: var(--text); color: var(--screen); }
+nav .author { display: none; }
+main p, main h2 { margin: 0; }
+article, footer { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--tag); }
+h2 { font-size: 1em; font-weight: 700; }
+[data-tag] { position: relative; padding-left: 7ch; overflow-wrap: anywhere; }
+[data-tag]::before { content: attr(data-tag); content: attr(data-tag) / ""; position: absolute; left: 0; color: var(--tag); font-weight: 400; }
+@media (min-width: 44rem) {
+  body { font-size: 18px; }
+  nav a { grid-template-columns: 1fr 26ch 4ch; }
+  nav .author { display: block; }
+}
