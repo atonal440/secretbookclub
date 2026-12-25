@@ -16,7 +16,7 @@ A woman grows up, avoids marriage, becomes a spinster and then a maiden aunt, an
 
 #### Iain M. Banks, 1988
 
-The [Culture novels](https://en.wikipedia.org/wiki/Culture_series) are important works of fiction right now in the same way that the West Wing was fifteen years ago: fans of these books are trying to make them real, only half understanding them. These are fascinating books, anarchist power fantasies deeply equivocal about power and fantasies. Read this one, then ask your preferred LLM which one to read next.
+The [Culture novels](https://en.wikipedia.org/wiki/Culture_series) are important works of fiction right now in the same way that *The West Wing* was fifteen years ago: fans of these books are trying to make them real, only half understanding them. These are fascinating books, anarchist power fantasies deeply equivocal about power and fantasies. Read this one, then ask your preferred LLM which one to read next.
 
 ## [Tranny Jackass](https://trannyjackass.com/)
 
